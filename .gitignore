@@ -1,0 +1,17 @@
+# OS / cruft
+.DS_Store
+**/.DS_Store
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Archived tarball of the starter (not needed in the repo)
+archive.tar.gz
+
+# Udacity instruction scratch files
+project
+project_details.txt
+project_introduction.txt
+
+# macOS AppleDouble files
+._*

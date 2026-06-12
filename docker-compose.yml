@@ -1,0 +1,11 @@
+services:
+  notebook:
+    build: .
+    image: ibm-recommender
+    container_name: ibm-recommender
+    ports:
+      - "8889:8888"
+    volumes:
+      - ./:/workspace
+    # Data, project_tests.py and the *.p pickle files live in archive/.
+    working_dir: /workspace/archive
